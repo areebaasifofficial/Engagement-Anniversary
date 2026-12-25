@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Anniversary❤️</title>
+  
+  <!-- Tailwind CSS for layout and utility classes -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- Google Fonts: Great Vibes (Calligraphy) & Plus Jakarta Sans (Clean UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link href="style.css" rel="stylesheet"
+<body>
+
+  <!-- Deep Romantic Gradient Background & Glowing Bokeh Orbs -->
+  <div class="romantic-bg"></div>
+  <div class="bokeh-orb" style="width: 340px; height: 340px; background: #ff2e7e; top: -60px; left: -50px;"></div>
+  <div class="bokeh-orb" style="width: 400px; height: 400px; background: #c026d3; bottom: -100px; right: -60px; animation-delay: -5s;"></div>
+  <div class="bokeh-orb" style="width: 280px; height: 280px; background: #fb7185; top: 45%; left: 65%; animation-delay: -9s;"></div>
+
+  <!-- Ambient Floating Sparkles & Translucent Glass Heart Cards -->
+  <div id="ambient-layer" aria-hidden="true"></div>
+
+  <!-- Top Right Love Music Pill Button -->
+   <audio id="bg-music" src="love-song.mp3" loop preload="metadata"></audio>
+  <button id="music-toggle" class="music-pill" aria-label="Toggle Romantic Music">
+    <span id="music-icon">🎵</span>
+    <span id="music-label">Love Music</span>
+    <span class="music-bars" aria-hidden="true">
+      <span class="music-bar"></span>
+      <span class="music-bar"></span>
+      <span class="music-bar"></span>
+    </span>
+  </button>
+
+  <!-- Main Center Glassmorphic Card -->
+  <main class="hero-glass-card" role="region" aria-label="Anniversary Card">
+    
+    <!-- Top 5 Indicator Dots -->
+    <nav class="dots-nav" aria-label="Love Story Slides">
+      <button class="dot-btn active" data-slide="0" aria-label="Slide 1: Happy Anniversary"></button>
+      <button class="dot-btn" data-slide="1" aria-label="Slide 2: Our Timeline"></button>
+      <button class="dot-btn" data-slide="2" aria-label="Slide 3: Favorite Memories"></button>
+      <button class="dot-btn" data-slide="3" aria-label="Slide 4: Love Letter"></button>
+      <button class="dot-btn" data-slide="4" aria-label="Slide 5: Forever Promise"></button>
+    </nav>
+
+    <!-- SLIDE 1: Hero Welcome (Matches the video frame accurately) -->
+    <section class="slide-content active" data-slide-panel="0">
+      <p class="tracked-subtitle">A SPECIAL DAY OF LOVE</p>
+      <h1 class="calligraphy-title">Happy Anniversary</h1>
+      <p class="text-pink-100/95 text-base sm:text-lg font-normal max-w-xl leading-relaxed mb-9">
+        Every love story is beautiful, but ours is my Favorite Forever ❤️
+      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
+        <button id="open-story-btn" class="btn-primary-pink">
+          <span>Open Love Story</span>
+          <span>💌</span>
+        </button>
+        <button id="send-kiss-btn" class="btn-glass-secondary">
+          <span>Send A Flying Kiss</span>
+          <span>😘</span>
+        </button>
+      </div>
+    </section>
+
+    <!-- SLIDE 2: Our Love Timeline -->
+    <section class="slide-content" data-slide-panel="1">
+      <p class="tracked-subtitle">CHAPTER I • OUR JOURNEY</p>
+      <h2 class="slide-heading">How Our Story Began</h2>
+      <p class="text-pink-100/85 text-sm sm:text-base mb-5 max-w-lg">
+        From the very first hello to every heartbeat since, every moment with you feels like magic.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-3 gap-3.5 w-full text-left">
+        <div class="inner-glass-box">
+          <div class="text-xl mb-1">✨</div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-pink-200">First Spark</div>
+          <div class="font-semibold text-white text-sm mt-0.5">Engagement Day</div>
+          <p class="text-xs text-pink-100/80 mt-1.5 leading-relaxed">
+            Shuruat to ghar walon ki pasand aur ek arranged mulaqat se hui thi, jahan hum dono bilkul ajnabi thay. Magar pehli hi baat cheet mein woh ajeeb si apnaiyat mehsoos hui jo rishta ghar walon ne jora tha, usey hamare dilon ne foran qubool kar liya.
+          </p>
+        </div>
+
+        <div class="inner-glass-box">
+          <div class="text-xl mb-1">🌹</div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-pink-200">First Date</div>
+          <div class="font-semibold text-white text-sm mt-0.5">Getting to Know Each other</div>
+          <p class="text-xs text-pink-100/80 mt-1.5 leading-relaxed">
+            Engagement ke baad guzra har din humein aur kareeb lata gaya. Lambi baaton, choti choti khushiyon aur ek doosre ke khayal ne is arranged rishte ko zindagi bhar ki dosti aur mohabbat mein badal diya.
+          </p>
+        </div>
+
+        <div class="inner-glass-box">
+          <div class="text-xl mb-1">💞</div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-pink-200">Today & Always</div>
+          <div class="font-semibold text-white text-sm mt-0.5">Counting Down to Forever</div>
+          <p class="text-xs text-pink-100/80 mt-1.5 leading-relaxed">
+            Ab bas intezar hai us khubsurat din ka jab hum hamesha ke liye ek ho jayenge. Nayi zindagi, nayi khushiyon aur zindagi bhar saath chalne ke jo khwab saath dekhe thay, ab woh haqeeqat ban'ne wale hain.          </p>
+        </div>
+      </div>
+
+      <div class="slide-nav-controls">
+        <button class="nav-text-btn" onclick="goToSlide(0)">← Back</button>
+        <span class="text-xs text-pink-200/75 font-medium">2 of 5</span>
+        <button class="nav-text-btn" onclick="goToSlide(2)">Memories →</button>
+      </div>
+    </section>
+
+    <!-- SLIDE 3: Favorite Memories -->
+    <section class="slide-content" data-slide-panel="2">
+      <p class="tracked-subtitle">CHAPTER II • CHERISHED MOMENTS</p>
+      <h2 class="slide-heading">Little Things I Adore</h2>
+      <p class="text-pink-100/85 text-sm sm:text-base mb-5 max-w-lg">
+        It’s the quiet, everyday moments with you that turn into my most treasured memories.
+      </p>
+
+      <div class="grid grid-cols-1 sm:grid-cols-2 gap-3.5 w-full text-left">
+        <div class="inner-glass-box flex items-start gap-3">
+          <span class="text-2xl mt-0.5">🌙</span>
+          <div>
+            <h3 class="font-semibold text-white text-sm">Late Night Talks</h3>
+            <p class="text-xs text-pink-100/80 mt-1 leading-relaxed">
+              Apne khwab, chote chote mazaq aur ajeeb si baatein share karna jab tak muskurate hue neend na aa jaye.
+            </p>
+          </div>
+        </div>
+
+        <div class="inner-glass-box flex items-start gap-3">
+          <span class="text-2xl mt-0.5">☕</span>
+          <div>
+            <h3 class="font-semibold text-white text-sm">Quiet Mornings</h3>
+            <p class="text-xs text-pink-100/80 mt-1 leading-relaxed">
+              Subah uth kar yeh ehsaas ke aap mere saath hain, sab se sada din ko bhi khaas bana deta hai.
+            </p>
+          </div>
+        </div>
+
+        <div class="inner-glass-box flex items-start gap-3">
+          <span class="text-2xl mt-0.5">💖</span>
+          <div>
+            <h3 class="font-semibold text-white text-sm">Endless Laughter</h3>
+            <p class="text-xs text-pink-100/80 mt-1 leading-relaxed">
+              Aapke saath baat karte waqt na kuch sochna parta hai na dikhawa karna—bas be-wajah ki hansi aur apnaiyat hoti hai.
+            </p>
+          </div>
+        </div>
+
+        <div class="inner-glass-box flex items-start gap-3">
+          <span class="text-2xl mt-0.5">🎁</span>
+          <div>
+            <h3 class="font-semibold text-white text-sm">Little Surprises</h3>
+            <p class="text-xs text-pink-100/80 mt-1 leading-relaxed">
+              Bina kahe ek doosre ki choti choti baton ka khayal rakhna yeh chote gestures hi is rishte ko sab se khaas banate hain.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <div class="slide-nav-controls">
+        <button class="nav-text-btn" onclick="goToSlide(1)">← Timeline</button>
+        <span class="text-xs text-pink-200/75 font-medium">3 of 5</span>
+        <button class="nav-text-btn" onclick="goToSlide(3)">Love Letter →</button>
+      </div>
+    </section>
+
+    <!-- SLIDE 4: Romantic Love Letter -->
+    <section class="slide-content" data-slide-panel="3">
+      <p class="tracked-subtitle">CHAPTER III • FROM MY HEART</p>
+      <h2 class="slide-heading">A Letter For You</h2>
+
+      <div class="inner-glass-box w-full max-w-xl text-left p-5 sm:p-6 my-1">
+        <p class="text-pink-100/95 text-sm sm:text-base leading-relaxed italic">
+          "To My Fiance🌹 <br> <br>
+           Shukriya us har lamhe ke liye jab aapne mujhe samjha, mera saath diya aur mujhe itna special feel karaya. Pata hi nahi chala kab ek arranged rishta meri zindagi ki sab se pyari mohabbat ban gaya. Har naye din ke saath aapko chahne ki wajah aur barh jati hai. <br> <br>
+           Happy Engagement Anniversary, always & forever❤️"
+        </p>
+      </div>
+
+      <div class="slide-nav-controls">
+        <button class="nav-text-btn" onclick="goToSlide(2)">← Memories</button>
+        <span class="text-xs text-pink-200/75 font-medium">4 of 5</span>
+        <button class="nav-text-btn" onclick="goToSlide(4)">Forever Promise →</button>
+      </div>
+    </section>
+
+    <!-- SLIDE 5: Forever Promise & Interactive Kiss Celebration -->
+    <section class="slide-content" data-slide-panel="4">
+      <p class="tracked-subtitle">CHAPTER IV • FOREVER & ALWAYS</p>
+      <h2 class="slide-heading">Here’s To Forever</h2>
+      <p class="text-pink-100/95 text-sm sm:text-base max-w-lg leading-relaxed mb-6">
+          I Promise, Zindgi k hr achy bury wqt may hmesha ap ka sth dn dn kbi apka sath ni choru gi 🤝💕      </p>
+
+      <div class="flex flex-col sm:flex-row items-center justify-center gap-3.5 w-full sm:w-auto">
+        <button id="celebrate-kisses-btn" class="btn-primary-pink">
+          <span>Shower With Love & Kisses</span>
+          <span>💖</span>
+        </button>
+        <button onclick="goToSlide(0)" class="btn-glass-secondary">
+          <span>Replay From Start</span>
+          <span>✨</span>
+        </button>
+      </div>
+
+      <div class="slide-nav-controls">
+        <button class="nav-text-btn" onclick="goToSlide(3)">← Love Letter</button>
+        <span class="text-xs text-pink-200/75 font-medium">5 of 5</span>
+        <button class="nav-text-btn" onclick="goToSlide(0)">Home ↺</button>
+      </div>
+    </section>
+<script src="script.js"></script>
+  </main>
+
+  <!-- Toast Notification for Flying Kisses & Music -->
+  <div id="love-toast" class="love-toast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
